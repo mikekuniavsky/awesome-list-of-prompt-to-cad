@@ -1,6 +1,9 @@
 # Mike's (not really) Awesome List of Prompt to CAD tools
 ## Text to CAD is great. It's AI-meets-CAD. I've been looking at this space for several years, but it's really heating up now, so I decided to start listing tools/repos of products that do prompt-to-cad. 
  *NB I define "CAD" as "parametric 3D CAD" rather than CAD-like renderings, meshes, prompt-to-vector, or prompt-to-PCB layout CAD.*
+## CAD Generation Models
+ * CADeau: (code TK) Paper: https://arxiv.org/abs/2612.10754v1
+ * CAD-Coder: https://github.com/anniedoris/cad-coder (paper: https://arxiv.org/abs/2505.14646)
 ## Generative Parametric CAD Benchmarks
 * MUSE: https://dong7313.github.io/muse-benchmark/leaderboard.html (Paper: https://arxiv.org/abs/2605.28579)
 * P3D: https://spatiaos.github.io/projects/P3D-Bench/ (Paper: https://arxiv.org/abs/2606.11152)
