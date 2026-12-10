@@ -4,6 +4,7 @@
 ## CAD Generation Models
  * CADeau: (code TK) Paper: https://arxiv.org/abs/2612.10754v1
  * CAD-Coder: https://github.com/anniedoris/cad-coder (paper: https://arxiv.org/abs/2505.14646)
+ * Code Any Shape: https://huggingface.co/Dyfcalid/code-any-shape-4b (paper: https://arxiv.org/abs/2612.11712)
 ## Generative Parametric CAD Benchmarks
 * MUSE: https://dong7313.github.io/muse-benchmark/leaderboard.html (Paper: https://arxiv.org/abs/2605.28579)
 * P3D: https://spatiaos.github.io/projects/P3D-Bench/ (Paper: https://arxiv.org/abs/2606.11152)
