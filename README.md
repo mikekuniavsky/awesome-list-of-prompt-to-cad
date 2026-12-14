@@ -16,6 +16,7 @@
 * brepbench: https://brepbench.org/
 * RealCADBench: https://arxiv.org/abs/2609.03773 (not CADBench! Generates FreeCAD)
 * Workflow-CAD-bench: https://workflowcad.github.io/#benchmark (Paper: https://arxiv.org/abs/2611.38444 )
+* DraftCADBench: (Paper: https://arxiv.org/abs/2612.18046v1)
 ## Open Source
 * CADAM: github.com/Adam-CAD/CADAM
 * text-to-cad: https://github.com/earthtojake/text-to-cad
