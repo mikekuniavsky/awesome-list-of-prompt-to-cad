@@ -77,6 +77,7 @@
 * Claude for Creative work Autodesk Fusion: https://claude.ai/directory/connectors/ant.dir.gh.autodesk.fusion-mcp
 * Claude for Creative work Blender: https://www.blender.org/lab/mcp-server/
 * Raven for Rhino: https://www.raven.build/en
+* openSolid: https://github.com/winterlzd/openSolid (an MCP client can turn a prompt into a parametric part whose features you can edit in the desktop app)
 * AI Chat in SolidCraft: https://github.com/tangency-labs/solidcraft (Solidcraft is an Open Source Onshape clone: https://github.com/tangency-labs/solidcraft )
 
 * My collection of perhaps-relevant papers on Zotero: https://www.zotero.org/mikekuniavsky/collections/EDKAXFLH/collection
