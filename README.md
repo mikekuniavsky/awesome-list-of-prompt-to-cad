@@ -36,6 +36,7 @@
 * BREPcode: https://github.com/RandoTechNerd/BREPcode
 * SOMA: https://github.com/Kai-Jungsthoefel/SOMA
 * Chili3D: https://chili3d.com/
+* Taper: https://github.com/kaitoi-labs/taper (a coding agent writes an editable parametric script, with STEP export)
 ## Startups and not obviously open source projects working on de novo prompt-to-CAD tools
 * Orville: https://www.ballistalabs.ai/
 * Vibe CAD: https://app.cadxstudio.in/ [dead]
