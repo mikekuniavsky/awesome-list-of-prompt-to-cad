@@ -65,6 +65,7 @@
 ## Fellow travelers
 * Hanomi: https://www.hanomi.ai/ (3D CAD to 2D technical drawings)
 * A step-by-step workflow for using Astra with FreeCAD: https://www.geeky-gadgets.com/chatgpt-6-astra-freecad-setup/
+* sim4: https://sim4agent.com/ (hosted FEA over MCP: checks whether a generated STEP part holds its load)
 ## Plugins
 * Node to Talk plugin for Blender nodes: https://superhivemarket.com/products/node-to-talk
 ## AI workflow automation assistants📎 for existing tools
